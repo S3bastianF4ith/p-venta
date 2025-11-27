@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Overwatch Store — Punto de Venta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1>Overwatch Store — Punto de Venta</h1>
+            <p>Tienda oficial temática Overwatch — merchandising, figuras y accesorios.</p>
+        </div>
+    </header>
+
+    <section id="controls" class="controls">
+        <label for="category">Categoría:</label>
+        <select id="category">
+            <option value="all">Todas</option>
+            <option value="figures">Figuras</option>
+            <option value="apparel">Ropa</option>
+            <option value="posters">Posters</option>
+            <option value="accessories">Accesorios</option>
+            <option value="collectibles">Coleccionables</option>
+        </select>
+
+        <label for="search">Buscar producto:</label>
+        <input id="search" type="text" placeholder="Ej: Tracer, D.Va, Mercy..." />
+
+        <button id="filterBtn">Filtrar</button>
+        <button id="clearBtn">Limpiar</button>
+    </section>
+    <main class="site-main">
+        <section id="products" class="panel full-section products-panel">
+            <h2>Productos</h2>
+            <div class="table-wrap">
+                <table id="productsTable" cellpadding="6" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th class="col-img">Imagen</th>
+                            <th class="col-name">Producto</th>
+                            <th class="col-cat">Categoría</th>
+                            <th class="col-desc">Descripción</th>
+                            <th class="col-price">Precio (USD)</th>
+                            <th class="col-qty">Cantidad</th>
+                            <th class="col-act">Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-category="figures">
+                            <td><img src="img/lovelyjuno.jpg" alt="Juno Figura"></td>
+                            <td>Figura de Juno (15cm)</td>
+                            <td>Figuras</td>
+                            <td>Figura coleccionable de Juno</td>
+                            <td class="price">200</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                        <tr data-category="posters">
+                            <td><img src="img/reavapost.jpg" alt="Poster Reaper"></td>
+                            <td>Poster Reaper (A2)</td>
+                            <td>Posters</td>
+                            <td>Poster de alta calidad con ilustración de Reaper.</td>
+                            <td class="price">12.00</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                        <tr data-category="apparel">
+                            <td><img src="img/dokiwat.jpg" alt="Playera Dokiwatch"></td>
+                            <td>Playera Dokiwatch (S/M/L)</td>
+                            <td>Ropa</td>
+                            <td>Playera de manga larga de la serie Dokiwatch</td>
+                            <td class="price">40</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                        <tr data-category="accessories">
+                            <td><img src="img/kiriko.jpg" alt="Kunais Kiriko"></td>
+                            <td>Kunais de Kiriko</td>
+                            <td>Accesorios</td>
+                            <td>Kunais edición temática de Kiriko.</td>
+                            <td class="price">65.00</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                        <tr data-category="collectibles">
+                            <td><img src="img/Winton.jpg" alt="Winto overwat"></td>
+                            <td>Winton Overwat</td>
+                            <td>Coleccionables</td>
+                            <td>Winton overwat (profe tiene que ver con el juego el porque le puse asi).</td>
+                            <td class="price">15.00</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                        <tr data-category="posters">
+                            <td><img src="img/waifuwatch.jpg" alt="Poster Chicas ow"></td>
+                            <td>Poster Ow (A2)</td>
+                            <td>Posters</td>
+                            <td>Poster de alta calidad con ilustraciónes de las personajes de overwatch.</td>
+                            <td class="price">12.00</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                        <tr data-category="apparel">
+                            <td><img src="img/reava.jpg" alt="Playera de reaper"></td>
+                            <td>Playera de Reaper (S/M/L)</td>
+                            <td>Ropa</td>
+                            <td>Camisa de manga corta de reaper</td>
+                            <td class="price">35</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                        <tr data-category="accessories">
+                            <td><img src="img/la sillon.jpg" alt="Silla Ow"></td>
+                            <td>Silla Ow</td>
+                            <td>Accesorios</td>
+                            <td>Silla oficial de overwatch.</td>
+                            <td class="price">65.00</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                        <tr data-category="figures">
+                            <td><img src="img/agañas.jpg" alt="Estatua Widow"></td>
+                            <td>Estatua Widow Premium</td>
+                            <td>Figuras</td>
+                            <td>Estatua detallada de Widowmaker en pose de victoria.</td>
+                            <td class="price">90</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                        <tr data-category="collectibles">
+                            <td><img src="img/Mamatra.jpg" alt="Figura ramattra"></td>
+                            <td>Figura De ramatra</td>
+                            <td>Coleccionables</td>
+                            <td>Figura coleccionable de Ramattra.</td>
+                            <td class="price">120</td>
+                            <td><input type="number" min="1" value="1" class="qty"></td>
+                            <td><button class="addBtn">Añadir</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="cart" class="panel full-section cart-panel" aria-label="Carrito de compras">
+            <h2>Carrito</h2>
+            <table id="cartTable" cellpadding="6" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                        <th>Subtotal</th>
+                        <th>Eliminar</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3" style="text-align:right"><strong>Total:</strong></td>
+                        <td id="total">0.00</td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <h3>Pago</h3>
+            <label for="customer">Cliente:</label>
+            <input id="customer" type="text" placeholder="Nombre del cliente">
+
+            <label for="payment">Método de pago:</label>
+            <select id="payment">
+                <option value="cash">Efectivo</option>
+                <option value="card">Tarjeta</option>
+                <option value="mobile">Pago móvil</option>
+            </select>
+
+            <label for="notes">Notas / dirección (opcional):</label>
+            <textarea id="notes" rows="2" placeholder="Notas para envío o pedido"></textarea>
+
+            <div class="cart-actions">
+                <button id="checkout">Cobrar</button>
+                <button id="clearCart">Vaciar carrito</button>
+            </div>
+        </section>
+
+        <section id="info" class="panel full-section info-panel">
+            <h2>Información del establecimiento</h2>
+            <p>Overwatch Store — Horario: 10:00 - 20:00. Dirección: Calle Heroes 123.</p>
+            <p>Contacto: <a href="mailto:info@overwatchstore.example">info@overwatchstore.example</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <small>Overwatch Store — Punto de Venta demo</small>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
